@@ -1,0 +1,15 @@
+LICENSE
+MANIFEST.in
+README.md
+pyproject.toml
+requirements.txt
+mensajes/__init__.py
+mensajes.egg-info/PKG-INFO
+mensajes.egg-info/SOURCES.txt
+mensajes.egg-info/dependency_links.txt
+mensajes.egg-info/requires.txt
+mensajes.egg-info/top_level.txt
+mensajes/adios/despedidas.py
+mensajes/hola/__init__.py
+mensajes/hola/saludos.py
+tests/test_hola.py
